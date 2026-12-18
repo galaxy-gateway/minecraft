@@ -1,5 +1,9 @@
 # Minecraft Server
 
+<p align="center">
+  <img src="assets/logo.jpg" alt="minecraft" width="280">
+</p>
+
 Minecraft 1.21.11 server with systemd management, playit.gg tunnel for external access, and optional Fabric mod support.
 
 **Server Address:** `starbase.minecraft.party`
