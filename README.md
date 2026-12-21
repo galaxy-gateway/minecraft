@@ -4,7 +4,7 @@
   <img src="assets/logo.jpg" alt="minecraft" width="280">
 </p>
 
-Minecraft 1.21.11 server with systemd management, playit.gg tunnel for external access, and optional Fabric mod support.
+Minecraft 1.21.1 server with systemd management, playit.gg tunnel for external access, and optional Fabric mod support.
 
 **Server Address:** `starbase.minecraft.party`
 
@@ -30,7 +30,7 @@ The easiest way to install Fabric:
 make fabric-install
 ```
 
-This downloads the Fabric installer and sets up Fabric for Minecraft 1.21.11.
+This downloads the Fabric installer and sets up Fabric for Minecraft 1.21.1.
 
 ### Manual Installation
 
@@ -42,7 +42,7 @@ make fabric-download
 # Or: wget https://maven.fabricmc.net/net/fabricmc/fabric-installer/1.1.1/fabric-installer-1.1.1.jar
 
 # Install Fabric server
-java -jar fabric-installer-1.1.1.jar server -mcversion 1.21.11 -downloadMinecraft
+java -jar fabric-installer-1.1.1.jar server -mcversion 1.21.1 -downloadMinecraft
 
 # View all options
 java -jar fabric-installer-1.1.1.jar help
